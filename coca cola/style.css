@@ -1,0 +1,117 @@
+:root{
+    --cor1: #EC4747;
+    --cor2: #FF0000;
+    --cor3: #E80000;
+    --cor4: #B50000;
+    --cor5: #691F1F;
+}
+
+/*parametros gerais*/
+*{
+    border: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+jb
+body{
+    background-color: #e3808048;
+}
+
+/*titulo principal*/
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: var(--cor1);
+}
+
+h2{
+    margin: 10px 0;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #EC4747, transparent);
+}
+
+/*imagem principal cim a logo da coca cola*/
+#coca1{
+    margin: 0px 10px 20px 70px;
+    width: 90%;
+    height: 20em;
+}
+
+/*Edita os paragrafos no geral*/
+p{
+    font-weight: bold;
+    margin: 20px;
+}
+
+/*imagen com duas pessoas com a coca cola e texto que está complementando a imagen (esta do lado dela)*/
+#pessoas{
+    border-radius: 10px;
+    margin: 0px 10px 20px 70px;
+    width: 50%;
+    height: 20em;
+}
+
+#pessoastexto{
+    padding-top: 15px;
+    background-color: #e80000ae;
+    align-items: center;
+    display: flex;
+}
+
+/*Edita as fotos dos fundadores da coca*/
+#ceo{
+    width: 5oem;
+    height: 20em;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.fun{
+    width: 15em;
+    height: 15em;
+    margin: 50px;
+    border-radius: 50%;
+    transition-duration: 0.5s;
+}
+
+:hover.fun{
+    width: 18em;
+    height: 18em;
+}
+
+
+#ceo2{
+    width: 15em;
+    height: 15em;
+    margin: 50px;
+    border-radius: 50%;
+    transition-duration: 0.5s;
+}
+
+:hover#ceo2{
+    width: 18em;
+    height: 18em;
+}
+
+#ceobr{
+    width: 15em;
+    height: 15em;
+    margin: 50px;
+    border-radius: 50%;
+    transition-duration: 0.5s;
+}
+
+:hover#ceobr{
+    width: 18em;
+    height: 18em;
+}
+
+/*rodapé do site*/
+footer{
+    background-color: var(--cor1);
+    text-align: center;
+}
+
+/*responsividade*/
+
